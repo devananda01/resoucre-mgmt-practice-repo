@@ -12,5 +12,12 @@
     "location": "Room 101",
     "description": "HP Monitor",
     "owner": "admin@example.com"
+  },
+  {
+    "name": "API Test",
+    "location": "Loc",
+    "description": "Desc",
+    "owner": "api@test.com",
+    "id": "1796174680833259"
   }
 ]
